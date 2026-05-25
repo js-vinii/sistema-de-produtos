@@ -1,0 +1,56 @@
+/* Cor de fundo */
+body {
+    background-color: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estilização da Barra de Navegação */
+.navbar-custom {
+    background-color: #0b5ed7; /* Azul corporativo */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.navbar-custom .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    margin: 0 5px;
+    transition: all 0.3s;
+}
+
+.navbar-custom .nav-link:hover, 
+.navbar-custom .nav-link.active {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 5px;
+}
+
+/* Estilização dos Cards */
+.card-custom {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.card-title-custom {
+    color: #0b5ed7;
+    font-weight: 700;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+/* Ajustes na tabela */
+.table th {
+    background-color: #e9ecef;
+    color: #495057;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #e2e8f0;
+}
